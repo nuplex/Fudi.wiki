@@ -29,6 +29,7 @@ To set up the database, you will need to call the DatabaseInteractor class for m
 `
 
 **I do not know anything about firebase, so if it makes things easier than... SQL, disregard the below**
+
 All data that these objects store needs to be retrievable via the database. Storing most is straight forward.
 Some notes:
 1. Representations of a User and CommentSection are their ids in the database, as they have their own separate tables.
@@ -48,6 +49,9 @@ We have a website!
 The image database is located here under the directory /dish/
 All images are stored in that directory for retrieval.
 FTP details are in the project.
+
+###Work Distribution
+Backend Core might be lacking a little, so feel free to join Backend Database implement things (just avoid code conflicts).
 
 ###Other stuff
 Just ask me, I'll fill out more as it needs to be filled out.
