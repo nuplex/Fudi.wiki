@@ -13,7 +13,7 @@ Windows: [http://stackoverflow.com/a/27396952](http://stackoverflow.com/a/273969
 ***
 
 **WARNING**
-If you have an Android phone, use it, don't use an emulator, unless you know how to get the camera to work, then.... use an emulator if you want. Make sure it has enough memory.
+If you have an Android phone, use it, don't use an emulator, unless you know how to get the camera to work, then.... use an emulator if you want. Make sure it has enough memory. If you are using an emulator **use API 19**, this is what my phone is. We are supporting apis 18-23 but testing those is secondary (demo is on phone)
 
 ### Database
 To set up the database, you will need to call the DatabaseInteractor class for most methods. The DatabaseInteractorSoloWrapper class only causes the task of DatabaseInteractor to be non-Asynchronous. I'm not sure when this would be necessary, but if it is, it's there.
