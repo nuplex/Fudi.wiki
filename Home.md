@@ -32,15 +32,19 @@ To set up the database, you will need to call the DatabaseInteractor class for m
 All data that these objects store needs to be retrievable via the database. Storing most is straight forward.
 Some notes:
 1. Representations of a User and CommentSection are their ids in the database, as they have their own separate tables.
+
 2. CommentSections store their comments as incremental lookup ids to a seperate comment table that stores the comments. By incremental I just mean "csID + commentNumber" is the ID of the comment. I do not think I wrote a generateID() method for Comments, nor do they have IDs, feel free to add that if you want.
+
 3. A ReviewComment and GeneralComment need to be distinguished, but in the same table, so a GeneralComment would just have null field and some int/boolean in the table representing it is not a review.
-4. The Vote object would be stored as 3 ints (upvote, downvote, netvote). I'm kind of fuzzy on how this should be stored. It could have it's own table, or it could just be 3 columns at the end of FudDetail and the individual comment tables...
+
+4. The Vote object would be stored as 3 ints (upvote, downvote, netvote). I'm kind of fuzzy on how this should be stored. 
+It could have it's own table, or it could just be 3 columns at the end of FudDetail and the individual comment tables...
 
 ***
 
 ###Image Database and Website
 We have a website!
-** [http://fudi.us/](http://fudi.us/) **
+[http://fudi.us/](http://fudi.us/)
 The image database is located here under the directory /dish/
 All images are stored in that directory for retrieval.
 FTP details are in the project.
